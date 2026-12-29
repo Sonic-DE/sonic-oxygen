@@ -2,6 +2,10 @@
 
 The classic Oxygen style for apps and window borders, available in SonicDE as an optional alternative look.
 
+## 6.8.4 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.8.2 (2026-11-10)
 
 No SonicDE-specific changes in this release; it brings the package up to date with upstream.
